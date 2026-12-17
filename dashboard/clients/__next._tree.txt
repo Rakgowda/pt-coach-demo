@@ -1,5 +1,5 @@
-:HL["/pt-coach-demo/_next/static/chunks/23fpv2-binhi4.css","style"]
+:HL["/pt-coach-demo/_next/static/chunks/2w3ehx6-ugv0i.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"clients","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"dashboard","h":96,"c":"$Q2"}]]
-0:{"b":"SQu8kt3IWBIe0aalMh5Z9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JyRNx4_NhV0L8smzyotzu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
